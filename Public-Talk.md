@@ -19,3 +19,8 @@
 ***
 ### **▶ 회의록**
 - [[2023 06 15] 첫번째 회의록](https://docs.google.com/document/d/1k2jSKFhfA_Z8jt3V4BjHIt6oFCQjlMn_icTa0oEJcNc/edit?usp=sharing)
+
+
+***
+### **▶ Daily Scrum**
+- [[1주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit?usp=sharing)
