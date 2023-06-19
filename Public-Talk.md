@@ -15,3 +15,6 @@
 ***
 ### **기획안**
 [2023-06-19](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit#slide=id.p)
+
+***
+### **회의록**
