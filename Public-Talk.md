@@ -4,7 +4,7 @@
 
 
 ***
-### **▶Ground Rule**
+### **▶ Ground Rule**
 
 - 매일 아침 Daily Scrum을 사용하여 어제를 정리하고 오늘을 계획한다.
 - 주마다 기능을 구현한 것 중 문서화 시킬 것을 정리한다.
@@ -13,8 +13,8 @@
 - 일관적인 코딩 속도와 건강을 위해 휴식과 작업을 잘 조절하여 스스로 체력을 관리하여 계획적으로 진행한다.
 
 ***
-### **▶기획안**
+### **▶ 기획안**
 [2023-06-19](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit#slide=id.p)
 
 ***
-### **▶회의록**
+### **▶ 회의록**
