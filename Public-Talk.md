@@ -19,7 +19,7 @@
 
 ***
 ### **▶ 일정 계획**
-[스프레드 시트](https://docs.google.com/spreadsheets/d/1tocIangn_O5tLJc9qQZjjeLGuX6sbLRZGqBWMLc9mdk/edit?usp=sharing)
+- [스프레드 시트](https://docs.google.com/spreadsheets/d/1tocIangn_O5tLJc9qQZjjeLGuX6sbLRZGqBWMLc9mdk/edit?usp=sharing)
 
 ***
 ### **▶ 코드 설계**
