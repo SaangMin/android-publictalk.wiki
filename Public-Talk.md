@@ -1,25 +1,29 @@
 **Public Talk**
 
-> _네이버의 PAPAGO API를 이용한 다양한 언어의 원활한 채팅앱_
+> _💬🌏 네이버의 PAPAGO API를 이용한 다양한 언어의 원활한 채팅앱 🌏🗨️_
 
 
 ***
 ### **▶ Ground Rule**
 
-- 매일 아침 Daily Scrum을 사용하여 어제를 정리하고 오늘을 계획한다.
-- 주마다 기능을 구현한 것 중 문서화 시킬 것을 정리한다.
-- 코딩은 계획대로 진행하되 컨디션에 따라 계획은 유동적으로 변경하여 기한 내에 완성 시키는 것을 목적으로 둔다.
-- 새로운 기능을 구현할 때에는 코드 구현 방식을 스스로 설계한 후에 스스로 리뷰해보고 코딩을 진행한다.
-- 일관적인 코딩 속도와 건강을 위해 휴식과 작업을 잘 조절하여 스스로 체력을 관리하여 계획적으로 진행한다.
+ ✍️ 매일 아침 Daily Scrum을 사용하여 어제를 정리하고 오늘을 계획한다.
+ 
+ ✍️ 주마다 기능을 구현한 것 중 문서화 시킬 것을 정리한다.
+ 
+ ✍️ 코딩은 계획대로 진행하되 컨디션에 따라 계획은 유동적으로 변경하여 기한 내에 완성 시키는 것을 목적으로 둔다.
+ 
+ ✍️ 새로운 기능을 구현할 때에는 코드 구현 방식을 스스로 설계한 후에 스스로 리뷰해보고 코딩을 진행한다.
+ 
+ ✍️ 일관적인 코딩 속도와 건강을 위해 휴식과 작업을 잘 조절하여 스스로 체력을 관리하여 계획적으로 진행한다.
 
 ***
 ### **▶ 기획안**
-- [2023-06-19](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit#slide=id.p)
+ 📙 [2023-06-19](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit#slide=id.p)
 
 
 ***
 ### **▶ 일정 계획**
-- [스프레드 시트](https://docs.google.com/spreadsheets/d/1tocIangn_O5tLJc9qQZjjeLGuX6sbLRZGqBWMLc9mdk/edit?usp=sharing)
+ 📗 [스프레드 시트](https://docs.google.com/spreadsheets/d/1tocIangn_O5tLJc9qQZjjeLGuX6sbLRZGqBWMLc9mdk/edit?usp=sharing)
 
 ***
 ### **▶ 코드 설계**
@@ -27,9 +31,9 @@
 
 ***
 ### **▶ 회의록**
-- [[2023 06 15] 첫번째 회의록](https://docs.google.com/document/d/1k2jSKFhfA_Z8jt3V4BjHIt6oFCQjlMn_icTa0oEJcNc/edit?usp=sharing)
+ 1️⃣ [[2023 06 15] 첫번째 회의록](https://docs.google.com/document/d/1k2jSKFhfA_Z8jt3V4BjHIt6oFCQjlMn_icTa0oEJcNc/edit?usp=sharing)
 
 
 ***
 ### **▶ Daily Scrum**
-- [[1주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit?usp=sharing)
+ 1️⃣ [[1주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit?usp=sharing)
