@@ -16,6 +16,15 @@
 ### **▶ 기획안**
 - [2023-06-19](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit#slide=id.p)
 
+
+***
+### **▶ 일정 계획**
+[스프레드 시트](https://docs.google.com/spreadsheets/d/1tocIangn_O5tLJc9qQZjjeLGuX6sbLRZGqBWMLc9mdk/edit?usp=sharing)
+
+***
+### **▶ 코드 설계**
+- [로그인 화면(06/19)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+
 ***
 ### **▶ 회의록**
 - [[2023 06 15] 첫번째 회의록](https://docs.google.com/document/d/1k2jSKFhfA_Z8jt3V4BjHIt6oFCQjlMn_icTa0oEJcNc/edit?usp=sharing)
