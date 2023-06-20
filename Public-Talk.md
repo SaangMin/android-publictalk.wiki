@@ -4,7 +4,7 @@
 
 
 ***
-### ** 📌 Ground Rule**
+### **📌Ground Rule📌**
 
  ✍️ 매일 아침 Daily Scrum을 사용하여 어제를 정리하고 오늘을 계획한다.
  
@@ -17,27 +17,27 @@
  ✍️ 일관적인 코딩 속도와 건강을 위해 휴식과 작업을 잘 조절하여 스스로 체력을 관리하여 계획적으로 진행한다.
 
 ***
-### ** 📌 기획안**
+### **📌기획안📌**
  📙 [2023-06-19](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit#slide=id.p)
 
  📙 [2023-06-20(데이터 설계 수정)](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit?usp=sharing)
 
 
 ***
-### ** 📌 일정 계획**
+### **📌일정 계획📌**
  📗 [스프레드 시트](https://docs.google.com/spreadsheets/d/1tocIangn_O5tLJc9qQZjjeLGuX6sbLRZGqBWMLc9mdk/edit?usp=sharing)
 
 ***
-### ** 📌 코드 설계**
+### **📌코드 설계📌**
  📒 [2023-06-19(로그인 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
 
  📒 [2023-06-20(정보 입력 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
 
 ***
-### ** 📌 회의록**
+### **📌회의록📌**
  1️⃣ [[2023 06 15] 첫번째 회의록](https://docs.google.com/document/d/1k2jSKFhfA_Z8jt3V4BjHIt6oFCQjlMn_icTa0oEJcNc/edit?usp=sharing)
 
 
 ***
-### ** 📌 Daily Scrum**
+### **📌Daily Scrum📌**
  1️⃣ [[1주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit?usp=sharing)
