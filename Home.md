@@ -33,6 +33,11 @@
 
  📒 [2023-06-20(정보 입력 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
 
+
+***
+### **✍️기술 검토**
+ 💡[FCM (06 - 14)](https://docs.google.com/document/d/1oCEy7zXIkCd9lLg2qF9RsmfMZWD2S_wIrsI3lbUnAnQ/edit?usp=sharing)
+
 ***
 ### **📜회의록**
  1️⃣ [[2023 06 15] 첫번째 회의록](https://docs.google.com/document/d/1k2jSKFhfA_Z8jt3V4BjHIt6oFCQjlMn_icTa0oEJcNc/edit?usp=sharing)
