@@ -40,7 +40,7 @@
 ### **✍️기술 검토**
  💡[FCM [23-06-14]](https://docs.google.com/document/d/1oCEy7zXIkCd9lLg2qF9RsmfMZWD2S_wIrsI3lbUnAnQ/edit#bookmark=id.eommtdxf1wfq)
 
- 💡[[MultipleViewTypeRecyclerView vs RecyclerView [23-06-22]](https://docs.google.com/document/d/1oCEy7zXIkCd9lLg2qF9RsmfMZWD2S_wIrsI3lbUnAnQ/edit#bookmark=id.kw9kfw7zfdp8)
+ 💡[MultipleViewTypeRecyclerView vs RecyclerView [23-06-22]](https://docs.google.com/document/d/1oCEy7zXIkCd9lLg2qF9RsmfMZWD2S_wIrsI3lbUnAnQ/edit#bookmark=id.kw9kfw7zfdp8)
 
 ***
 ### **📜회의록**
