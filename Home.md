@@ -51,4 +51,4 @@
 
 ***
 ### **📌Daily Scrum**
- 1️⃣ [[1주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit?usp=sharing)
+ 1️⃣ [[1주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit#bookmark=id.t2k7cb2x2eb)
