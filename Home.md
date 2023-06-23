@@ -46,7 +46,7 @@
 
 ***
 ### **📜회의록**
- 1️⃣ [[2023-06-15] 첫번째 회의록](https://docs.google.com/document/d/1k2jSKFhfA_Z8jt3V4BjHIt6oFCQjlMn_icTa0oEJcNc/edit?usp=sharing)
+ 1️⃣ [[2023-06-15] 첫번째 회의록](https://docs.google.com/document/d/1k2jSKFhfA_Z8jt3V4BjHIt6oFCQjlMn_icTa0oEJcNc/edit#bookmark=id.3wu8n4ht01tc)
 
 
 ***
