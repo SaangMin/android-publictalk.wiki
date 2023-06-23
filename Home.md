@@ -33,7 +33,9 @@
 
  📒 [2023-06-20(정보 입력 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
 
- 📒 [2023-06-22(친구 목록 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [2023-06-21(친구 목록 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+
+ 📒 [2023-06-23(로그인 화면 / 정보 입력 화면 업데이트)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
 
 
 ***
