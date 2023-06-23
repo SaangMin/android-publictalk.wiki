@@ -45,11 +45,6 @@
  💡[MultipleViewTypeRecyclerView vs RecyclerView [23-06-22]](https://docs.google.com/document/d/1oCEy7zXIkCd9lLg2qF9RsmfMZWD2S_wIrsI3lbUnAnQ/edit#bookmark=id.kw9kfw7zfdp8)
 
 ***
-### **📜회의록**
- 1️⃣ [[2023-06-15] 첫번째 회의록](https://docs.google.com/document/d/1k2jSKFhfA_Z8jt3V4BjHIt6oFCQjlMn_icTa0oEJcNc/edit#bookmark=id.3wu8n4ht01tc)
-
-
-***
 ### **📌Daily Scrum**
  1️⃣ [[1주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit#bookmark=id.t2k7cb2x2eb)
 
