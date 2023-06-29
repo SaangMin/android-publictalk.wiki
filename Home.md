@@ -22,6 +22,8 @@
 
  📙 [2023-06-20(데이터 설계 수정)](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit?usp=sharing)
 
+ 📙 [2023-06-29(데이터 설계 수정 - Local Database)](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit?usp=sharing)
+
 
 ***
 ### **⏰일정 계획**
