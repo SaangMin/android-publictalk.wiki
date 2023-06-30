@@ -18,6 +18,7 @@
 
 ***
 ### **📋기획안**
+
  📙 [2023-06-19](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit#slide=id.p)
 
  📙 [2023-06-20(데이터 설계 수정)](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit?usp=sharing)
@@ -27,10 +28,12 @@
 
 ***
 ### **⏰일정 계획**
+
  📗 [스프레드 시트](https://docs.google.com/spreadsheets/d/1tocIangn_O5tLJc9qQZjjeLGuX6sbLRZGqBWMLc9mdk/edit?usp=sharing)
 
 ***
 ### **📐코드 설계**
+
  📒 [2023-06-19(로그인 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
 
  📒 [2023-06-20(정보 입력 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
@@ -42,12 +45,14 @@
 
 ***
 ### **✍️기술 검토**
+
  💡[FCM [23-06-14]](https://docs.google.com/document/d/1oCEy7zXIkCd9lLg2qF9RsmfMZWD2S_wIrsI3lbUnAnQ/edit#bookmark=id.eommtdxf1wfq)
 
  💡[MultipleViewTypeRecyclerView vs RecyclerView [23-06-22]](https://docs.google.com/document/d/1oCEy7zXIkCd9lLg2qF9RsmfMZWD2S_wIrsI3lbUnAnQ/edit#bookmark=id.kw9kfw7zfdp8)
 
 ***
 ### **📌Daily Scrum**
+
  1️⃣ [[1주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit#bookmark=id.t2k7cb2x2eb)
 
  2️⃣ [[2주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit#bookmark=id.tqug5urqshm6)
@@ -55,4 +60,7 @@
 
 ***
 ### **📜주간 회고**
+
  1️⃣ [[1주차 주간 회고]](https://docs.google.com/document/d/1EOR5NJz0e9YWOSisCtBd_wPTs5p34fwJ9fILtYGDDsM/edit#bookmark=id.y1s6ifmhr4cy)
+
+ 2️⃣ [[2주차 주간 회고]](https://docs.google.com/document/d/1EOR5NJz0e9YWOSisCtBd_wPTs5p34fwJ9fILtYGDDsM/edit#bookmark=id.wf07xm6xy2dd)
