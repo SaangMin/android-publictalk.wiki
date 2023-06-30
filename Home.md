@@ -50,6 +50,8 @@
 
  💡[MultipleViewTypeRecyclerView vs RecyclerView [23-06-22]](https://docs.google.com/document/d/1oCEy7zXIkCd9lLg2qF9RsmfMZWD2S_wIrsI3lbUnAnQ/edit#bookmark=id.kw9kfw7zfdp8)
 
+[EventWrapper [23-06-30]](https://docs.google.com/document/d/1oCEy7zXIkCd9lLg2qF9RsmfMZWD2S_wIrsI3lbUnAnQ/edit#bookmark=id.pcrecviuol3)
+
 ***
 ### **📌Daily Scrum**
 
