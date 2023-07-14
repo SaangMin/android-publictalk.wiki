@@ -49,6 +49,8 @@
 
  📒 [2023-07-10(친구 찾기 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
 
+ 📒 [2023-07-13(친구 정보창)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+
 
 ***
 ### **✍️기술 검토**
