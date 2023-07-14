@@ -1,7 +1,8 @@
 **Public Talk**
 
-> _💬🌏 네이버의 PAPAGO API를 이용한 다양한 언어의 원활한 채팅앱 🌏🗨️_
+![icon_logo_title](https://github.com/SaangMin/android-publictalk/assets/60924703/cd2e7d23-ee9c-42e7-80c1-01ef272ba448)
 
+> _💬🌏 네이버의 PAPAGO API를 이용한 다양한 언어의 원활한 채팅앱 🌏🗨️_
 
 ***
 ### **📌Ground Rule**
