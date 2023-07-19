@@ -53,6 +53,11 @@
 
  📒 [2023-07-13(친구 정보창)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
 
+ 📒 [2023-07-14(채팅방 수정)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+
+ 📒 [2023-07-17(번역 결과 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+
+ 📒 [2023-07-19(설정 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
 
 ***
 ### **✍️기술 검토**
