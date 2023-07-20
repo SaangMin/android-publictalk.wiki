@@ -92,3 +92,5 @@
  3️⃣ [[3주차 주간 회고]](https://docs.google.com/document/d/1EOR5NJz0e9YWOSisCtBd_wPTs5p34fwJ9fILtYGDDsM/edit#bookmark=id.hldseaiz6tnz)
 
  4️⃣ [[4주차 주간 회고]](https://docs.google.com/document/d/1EOR5NJz0e9YWOSisCtBd_wPTs5p34fwJ9fILtYGDDsM/edit#bookmark=id.62gex4rlmho5)
+
+ 5️⃣ [[5주차 주간 회고]](https://docs.google.com/document/d/1EOR5NJz0e9YWOSisCtBd_wPTs5p34fwJ9fILtYGDDsM/edit#bookmark=id.5ajcim3yry6x)
