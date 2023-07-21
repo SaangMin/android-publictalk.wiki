@@ -19,7 +19,7 @@
 
 ***
 ### **📆  Project Kanban**
-[Project Kanban](https://github.com/users/SaangMin/projects/1)
+👍 [Project Kanban](https://github.com/users/SaangMin/projects/1)
 ***
 ### **📋기획안**
 
