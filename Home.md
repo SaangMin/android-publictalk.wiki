@@ -18,6 +18,9 @@
  ✍️ 일관적인 코딩 속도와 건강을 위해 휴식과 작업을 잘 조절하여 스스로 체력을 관리하여 계획적으로 진행한다.
 
 ***
+### **📆  Project Kanban**
+[Project Kanban](https://github.com/users/SaangMin/projects/1)
+***
 ### **📋기획안**
 
  📙 [2023-06-19](https://docs.google.com/presentation/d/160iBGZIKbpAhAV76PN4PAaHIJ0VYA9urruVc141PhB0/edit#slide=id.p)
