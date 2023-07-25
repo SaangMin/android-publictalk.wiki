@@ -40,27 +40,25 @@
 ***
 ### **📐코드 설계**
 
- 📒 [2023-06-19(로그인 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [[Google Draw.io]](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
 
- 📒 [2023-06-20(정보 입력 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [2023-06-19(로그인 화면)](https://docs.google.com/presentation/d/1urRCX5gi9cJKxSVdFz5NMhfP1etu6UrZHWBgpu-kbsM/edit?usp=sharing)
 
- 📒 [2023-06-21(친구 목록 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [2023-06-20(정보 입력 화면)](https://docs.google.com/presentation/d/1urRCX5gi9cJKxSVdFz5NMhfP1etu6UrZHWBgpu-kbsM/edit#slide=id.g237c57cfdd1_1_1)
 
- 📒 [2023-06-23(로그인 화면 / 정보 입력 화면 업데이트)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [2023-06-21(친구 목록 화면)](https://docs.google.com/presentation/d/1urRCX5gi9cJKxSVdFz5NMhfP1etu6UrZHWBgpu-kbsM/edit#slide=id.g237c57cfdd1_1_7)
 
- 📒 [2023-06-29(채팅 목록 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [2023-06-29(채팅 목록 화면)](https://docs.google.com/presentation/d/1urRCX5gi9cJKxSVdFz5NMhfP1etu6UrZHWBgpu-kbsM/edit#slide=id.g237c57cfdd1_1_11)
 
- 📒 [2023-07-03(채팅방 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [2023-07-03(채팅방 화면)](https://docs.google.com/presentation/d/1urRCX5gi9cJKxSVdFz5NMhfP1etu6UrZHWBgpu-kbsM/edit#slide=id.g237c57cfdd1_1_14)
 
- 📒 [2023-07-10(친구 찾기 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [2023-07-10(친구 찾기 화면)](https://docs.google.com/presentation/d/1urRCX5gi9cJKxSVdFz5NMhfP1etu6UrZHWBgpu-kbsM/edit#slide=id.g237c57cfdd1_1_17)
 
- 📒 [2023-07-13(친구 정보창)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [2023-07-13(친구 정보창)](https://docs.google.com/presentation/d/1urRCX5gi9cJKxSVdFz5NMhfP1etu6UrZHWBgpu-kbsM/edit#slide=id.g237c57cfdd1_1_20)
 
- 📒 [2023-07-14(채팅방 수정)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [2023-07-17(번역 결과 화면)](https://docs.google.com/presentation/d/1urRCX5gi9cJKxSVdFz5NMhfP1etu6UrZHWBgpu-kbsM/edit#slide=id.g237c57cfdd1_1_23)
 
- 📒 [2023-07-17(번역 결과 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
-
- 📒 [2023-07-19(설정 화면)](https://drive.google.com/file/d/1i5BIihdpLTM0X8LHceNeypkSlMzBxjQL/view?usp=sharing)
+ 📒 [2023-07-19(설정 화면)](https://docs.google.com/presentation/d/1urRCX5gi9cJKxSVdFz5NMhfP1etu6UrZHWBgpu-kbsM/edit#slide=id.g237c57cfdd1_1_26)
 
 ***
 ### **✍️기술 검토**
