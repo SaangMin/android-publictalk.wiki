@@ -84,6 +84,8 @@
 
  5️⃣ [[5주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit#bookmark=id.6oke4cdriil3)
 
+ 6️⃣ [[6주차 Daily Scrum]](https://docs.google.com/document/d/151eQaF-nOk4WURmVhRkMpht3_fiXPbSaRPgjLHbSzKA/edit#bookmark=id.pars51kbftbh)
+
 
 ***
 ### **📜주간 회고**
